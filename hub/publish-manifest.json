@@ -4,14 +4,14 @@
     "dataset": "zlysunshine/web3ai4io-sd",
     "space": "zlysunshine/web3ai4io-explorer"
   },
-  "request_upload": false,
+  "request_upload": true,
   "files": {
     "dataset": {
-      "README.md": "c562978a59e55c20eee8cf10add23c1be5eb3afdd50c7008af19903009b283a3",
+      "README.md": "f649b9c9733800d637c14a8a784ef75a2835d3df98534befecfd1e3407c7f36a",
       "companions/calendar_event_context.csv": "ad8ac8d7b311a36d425dc7defc6ab07dcf776aff1f4636d4050ba6d55d705997",
       "companions/temporal_hours_context.csv": "fed209c88e2c1d739fff5ad2d0f4d99aa585520414365e7e19e769118e2f40f9",
       "companions/token_age_context.csv": "7b98ab7ad062675a499169e088b68bf2d7728a7f84c655c493293df316fe732f",
-      "croissant.json": "388ecd591e71648d9553337939d167d556818c65788d3fb15c61715a38406b0b",
+      "croissant.json": "1df4423e9fc67ab28af76752aef8742d92c9baced62bab20a6bb93ab4f47f877",
       "data/ecosystem/base/layer2/chain_metrics.csv": "b373d8b8e07d1eea8d1b3a00cf7b3aba84f8137216d07af406b186854a97b301",
       "data/ecosystem/base/layer3/news_facts.csv": "e295583cf0cb203615c514b71f8761e00e6c3625f6f77cdc1c20a115cb4a4bd8",
       "data/ecosystem/base/layer4/mechanism-facts.csv": "f7b0023abda40edbf30f10c9b2136cabc97a37e46ca9c595113ac3fde9e59d38",
@@ -34,10 +34,10 @@
       "examples/disciplines.csv": "56aaf7d46820039669d21da8d94fa8d8e4307b2f828aece530efa1eaf9efbe6c",
       "examples/inquiry.csv": "73c993d5fe003d83355cf1dd736ec4970404d47e4717383e906e79bf2d6475a3",
       "metadata/chain_index.csv": "3f2f4b6ac66f48b583d73af0e15d4b7d2b91dd3bd7ffc7c8005a1adaa1b96080",
-      "metadata/context.md": "ef54f40903bd8d2dbad1bfc29c91377f948340c39b10ca57fe8d1abe183985f2",
+      "metadata/context.md": "abd17cfb1ca3455363967ffd7e4e3e1bc12cf40e946df7145b2951d34edea4fb",
       "metadata/fields.csv": "1d31edee9483d2a2ec9b7491b9cffdb87b859492ad6c97311fd4bffe29e4a49d",
       "metadata/product_dictionary.csv": "4a593482df9f9ac6405370d8d6c9c2bdb9ff4fda2582dcd0737979211a2311f9",
-      "metadata/rai.json": "24ffaa63c1eafc26e637c32dd75fb2f9958d8f28df55d8e2abb2dca746ebda0b",
+      "metadata/rai.json": "8ea9fda43adeebfd77c42b0afd0f12d366374bf515bc89db5ebc66ef57a52f2f",
       "metadata/rights_manifest.csv": "889df6ab72036481d00d6e9d1015f2c99809183dd215ff4039a2ae2887e0eb66",
       "metadata/rights_review.md": "86cafded84a97afbe0ab578bfe2ded30a67434edab128d325d68986a1f654edb",
       "metadata/source_to_products.csv": "3268273a70bc73a189dfc3db2f2d16134703d7ce5536f6a6e4800ceacda95d70",
@@ -53,8 +53,8 @@
       "products/trading_summary.csv": "c91d68a36323640e1e7d5a438aaf31e6df56cf4861b29ac77dfa27147fe5d3ef"
     },
     "space": {
-      "README.md": "80e4f76c6eb9c8a0c530cbec3aa6e4757ee9a329d786abe82f7a58b9735a16e2",
-      "index.html": "90f94f9cb83c5c386f8a5aa19e87e51e619e15dcb93a27c4e38a23f8d9ca9153"
+      "README.md": "5b3d1e2678650a0567d88d5b61ec402e6a1d315810121189734c2742dcafc998",
+      "index.html": "fc88d67161ecd80c05114b0a6e0297f1c425363be343c6d9fbf730ea24ad41c7"
     }
   }
 }

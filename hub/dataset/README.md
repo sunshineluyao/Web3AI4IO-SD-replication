@@ -2,7 +2,7 @@
 pretty_name: Web3AI4IO · Market entry, structure and dynamics
 license: other
 license_name: source-specific-terms
-license_link: https://github.com/sunshineluyao/Web3AI4IO-SD-replication/blob/5ad733fa62294d7c91b2be32c10a35d6267688fa/hub/dataset/metadata/rights_manifest.csv
+license_link: https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication/blob/107829e515acd90a40e865b168284497d5017c44/hub/dataset/metadata/rights_manifest.csv
 language:
 - en
 tags:
@@ -181,16 +181,16 @@ A launch, an issuing address and a minute each tell a different story. We start 
 
 1. **Trace the sources.** Start with the five layers and nine linkage tables. Distinguish when a statistic was measured, when it became public and which market it covers.
 2. **Choose the unit.** Load one of the three base products for an outcome. Its companion adds context at the same keys without adding observations. A missing measurement stays missing. A covered interval with no activity counts as zero.
-3. **Select a comparison.** Use the five disciplinary examples or the [worked analyses](https://github.com/sunshineluyao/Web3AI4IO-SD-replication/tree/main/gallery/figure6) to move from a measure to an explanation, forecast, event comparison or simulated policy. Retain the aggregation level when estimating uncertainty.
+3. **Select a comparison.** Use the five disciplinary examples or the [worked analyses](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication/tree/main/gallery/figure6) to move from a measure to an explanation, forecast, event comparison or simulated policy. Retain the aggregation level when estimating uncertainty.
 4. **Reconstruct when needed.** The Hub carries 19 eligible source tables, 13 derived or example tables and five inventories. The other 23 source tables have documented local access routes. Restricted prices and identifiable trajectories stay out of public downloads.
 
-[Explore six figures](https://huggingface.co/spaces/zlysunshine/web3ai4io-explorer) · [Replication code](https://github.com/sunshineluyao/Web3AI4IO-SD-replication) · [Terms by file](metadata/rights_manifest.csv) · [Rights review](metadata/rights_review.md)
+[Explore six figures](https://huggingface.co/spaces/global-nomad-nexus/web3ai4io-explorer) · [Replication code](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication) · [Terms by file](metadata/rights_manifest.csv) · [Rights review](metadata/rights_review.md)
 
 ## From 42 source tables to three products
 
 [Browse all tables by layer](metadata/source_to_products.md) or load **source-to-products**. The five layers cover 6 information, 9 economic, 3 news, 7 application and 8 macroeconomic tables. Nine additional tables connect Polymarket event outcomes by time and scope. Field names, applicable sources and limitations appear in the [context guide](metadata/context.md).
 
-Three optional configurations preserve the original row keys and counts. **token-age-context** uses the common start of the week for context and reports matching coverage for the 70 tokens on each platform. Count each platform once. **temporal-networks-context** and **calendar-event-context** use the start of each hour and minute. The counts describe available matches. They contain neither individual launch links nor prices. Use the [local recipe](https://github.com/sunshineluyao/Web3AI4IO-SD-replication/tree/main/reproduce/context) for time-aligned prices with authorised inputs. The five shared outcomes refer to Fed policy. No matched contract covers the bridge announcement or this CPI release directly.
+Three optional configurations preserve the original row keys and counts. **token-age-context** uses the common start of the week for context and reports matching coverage for the 70 tokens on each platform. Count each platform once. **temporal-networks-context** and **calendar-event-context** use the start of each hour and minute. The counts describe available matches. They contain neither individual launch links nor prices. Use the [local recipe](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication/tree/main/reproduce/context) for time-aligned prices with authorised inputs. The five shared outcomes refer to Fed policy. No matched contract covers the bridge announcement or this CPI release directly.
 
 ## Five ways into the data
 
@@ -206,7 +206,7 @@ Three optional configurations preserve the original row keys and counts. **token
 
 The catalogue covers **42 logical tables and 511 fields**. Six token-information tables anchor the registry and metadata history. Nine prediction-market tables link outcomes at platform, chain or shared scope. Token economics, reports and announcements, platform applications and the macroeconomic environment contribute 9, 3, 7 and 8 files. The registry and its creation-event alias describe the same launches.
 
-Seven source files and twelve researcher-derived files meet the current file-specific conditions. Their exact bytes match the frozen register. Twenty-three other source files are catalogue entries with [reconstruction routes](https://github.com/sunshineluyao/Web3AI4IO-SD-replication/blob/main/reproduce/REBUILD.md). Source rules, provenance and applicability differ. The word “raw” in a directory description cannot grant access to native payloads.
+Seven source files and twelve researcher-derived files meet the current file-specific conditions. Their exact bytes match the frozen register. Twenty-three other source files are catalogue entries with [reconstruction routes](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication/blob/main/reproduce/REBUILD.md). Source rules, provenance and applicability differ. The word “raw” in a directory description cannot grant access to native payloads.
 
 [Ten derived and example tables](metadata/product_dictionary.csv) sit alongside that inventory. Their observation units differ. The configuration names identify separate tables. The splits 'observations', 'examples' and 'inventory' describe content and carry no assignment to a machine-learning evaluation set.
 
@@ -220,7 +220,7 @@ The separate [metadata history summary](products/metadata_checkpoints.csv) cover
 
 ### Market structure and collective organisation
 
-All 367,373 launches map to 167,136 occupied role-address and hour combinations. The [concentration table](products/concentration.csv) gives the weekly Herfindahl–Hirschman index for issuance by address within each platform. The release reports **504 platform-hours**, including 502 occupied hours. 'edges' counts distinct issuing role addresses in an hour. 'launches' sums the edge weights. Reconstruct the full bipartite networks with [local code](https://github.com/sunshineluyao/Web3AI4IO-SD-replication/tree/main/reproduce/token_age) and the timestamped registry. Rare activity sequences can reveal public addresses. The downloadable projection removes address-level trajectories. Centrality and ownership cannot be recovered from these hourly totals alone.
+All 367,373 launches map to 167,136 occupied role-address and hour combinations. The [concentration table](products/concentration.csv) gives the weekly Herfindahl–Hirschman index for issuance by address within each platform. The release reports **504 platform-hours**, including 502 occupied hours. 'edges' counts distinct issuing role addresses in an hour. 'launches' sums the edge weights. Reconstruct the full bipartite networks with [local code](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication/tree/main/reproduce/token_age) and the timestamped registry. Rare activity sequences can reveal public addresses. The downloadable projection removes address-level trajectories. Centrality and ownership cannot be recovered from these hourly totals alone.
 
 ### Market dynamics and environmental change
 
@@ -231,7 +231,7 @@ The **12,240 rows** count creations around a 9 October Base bridge notice (24 ho
 ~~~python
 from datasets import load_dataset
 
-repo = "zlysunshine/web3ai4io-sd"
+repo = "global-nomad-nexus/web3ai4io-sd"
 def read(name, split="observations"):
     return load_dataset(repo, name, split=split)
 
@@ -249,7 +249,7 @@ source_map = read("source-to-products", "inventory")
 examples = read("inquiry-cases", "examples")
 ~~~
 
-Use the revision from the release log when citing a result. Private repositories require an authenticated session with read access.
+Use the revision from the release log when citing a result. The distributed files are publicly readable under the terms listed for each source.
 
 ## Interpretation and reuse
 
@@ -259,6 +259,6 @@ These observations describe protocol roles and reported events. Avoid deanonymis
 
 ## Provenance and citation
 
-Shilin Ou, Yutian Wang, Luyao Zhang, Xuewen Yu, Lingfang Li and Lin William Cong. *A cross-chain dataset and open framework for interdisciplinary scientific inquiry into token launch platforms*. Web3AI4IO, paper edition. Cite the repository, configuration and revision used. [Source revision](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-Template/tree/379fa57b7a29d1a69693ab3b8d17f3943933acb8) · [Field notes](metadata/fields.csv) · [Responsible use](metadata/rai.json) · [Report an issue](https://github.com/sunshineluyao/Web3AI4IO-SD-replication/issues).
+Shilin Ou, Yutian Wang, Luyao Zhang, Xuewen Yu, Lingfang Li and Lin William Cong. *A cross-chain dataset and open framework for interdisciplinary scientific inquiry into token launch platforms*. Web3AI4IO, paper edition. Cite the repository, configuration and revision used. [Source revision](https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-Template/tree/379fa57b7a29d1a69693ab3b8d17f3943933acb8) · [Field notes](metadata/fields.csv) · [Responsible use](metadata/rai.json) · [Report an issue](https://huggingface.co/datasets/global-nomad-nexus/web3ai4io-sd/discussions).
 
 The study documentation and each source retain their own terms. No blanket licence applies to third-party data. Follow the file register for attribution, scope and noncommercial conditions. Copying this repository to a different namespace requires updating the links and rechecking those conditions.

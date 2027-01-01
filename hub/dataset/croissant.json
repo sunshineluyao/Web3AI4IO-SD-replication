@@ -54,8 +54,8 @@
   ],
   "name": "Web3AI4IO market formation",
   "description": "A five-layer catalogue with 19 eligible files and separate aggregate or de-identified teaching views. CSV fields are exposed as lexical values. The field dictionary provides units and semantic types.",
-  "url": "https://huggingface.co/datasets/zlysunshine/web3ai4io-sd",
-  "license": "https://huggingface.co/datasets/zlysunshine/web3ai4io-sd/blob/main/metadata/rights_review.md",
+  "url": "https://huggingface.co/datasets/global-nomad-nexus/web3ai4io-sd",
+  "license": "https://huggingface.co/datasets/global-nomad-nexus/web3ai4io-sd/blob/main/metadata/rights_review.md",
   "version": "1.0.0",
   "creator": [
     {
@@ -7447,7 +7447,7 @@
   "rai:dataUseCases": "Reconstruct launch counts, compare age cohorts, explore issuer concentration and teach event alignment. Avoid targeting wallets and inferring causal effects without an identification design.",
   "rai:dataSocialImpact": "The resource can reduce the barrier to auditing public-market measures. Uniform launch-count denominators make comparisons interpretable. Treating addresses as people, public information as observed exposure or issuer shares as proof of market power can stigmatize groups or misdirect policy. Consult relevant rights holders before extensions involving Indigenous or community-governed information.",
   "rai:hasSyntheticData": false,
-  "prov:wasGeneratedBy": "https://github.com/sunshineluyao/Web3AI4IO-SD-replication",
+  "prov:wasGeneratedBy": "https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication",
   "prov:wasDerivedFrom": "https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-Template/tree/379fa57b7a29d1a69693ab3b8d17f3943933acb8",
   "datePublished": "2027-01-01",
   "citation": "Ou, Wang, Zhang, Yu, Li and Cong. A cross-chain dataset and open framework for interdisciplinary scientific inquiry into token launch platforms. Web3AI4IO. Paper edition, 2027.",

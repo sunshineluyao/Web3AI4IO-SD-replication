@@ -14,6 +14,6 @@
   "rai:dataUseCases": "Reconstruct launch counts, compare age cohorts, explore issuer concentration and teach event alignment. Avoid targeting wallets and inferring causal effects without an identification design.",
   "rai:dataSocialImpact": "The resource can reduce the barrier to auditing public-market measures. Uniform launch-count denominators make comparisons interpretable. Treating addresses as people, public information as observed exposure or issuer shares as proof of market power can stigmatize groups or misdirect policy. Consult relevant rights holders before extensions involving Indigenous or community-governed information.",
   "rai:hasSyntheticData": false,
-  "prov:wasGeneratedBy": "https://github.com/sunshineluyao/Web3AI4IO-SD-replication",
+  "prov:wasGeneratedBy": "https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication",
   "prov:wasDerivedFrom": "https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-Template/tree/379fa57b7a29d1a69693ab3b8d17f3943933acb8"
 }

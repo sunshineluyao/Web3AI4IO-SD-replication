@@ -265,7 +265,7 @@ function update(reset=true){
  $('figure').href=G+'/blob/main/gallery/'+pths[fig-1];$('figure').textContent=T('Figure ','图 ')+fig+' ↗';
  $('export').title=T('Download all plotted series, including hidden ones','下载所有绘图序列，包括已隐藏的序列');
  $('hf').href=H+'/viewer/'+view.conf;$('hf').textContent=T('Dataset ↗','数据集 ↗');
- $('bottom').textContent=T('Web3AI4IO  /  Source-specific terms apply. Dataset links may require access.','Web3AI4IO  /  请遵循各来源条款。数据集页面可能需要访问权限。');
+ $('bottom').textContent=T('Web3AI4IO  /  Source-specific terms apply.','Web3AI4IO  /  请遵循各来源条款。');
  $('next').textContent=fig===6?T('Start again ↗','重新开始 ↗'):T('Next · ','下一站 · ')+figlist[fig]+' →';
  $('plot').setAttribute('aria-label',view.question+' '+T('Drag or use arrow keys to rotate. Numerical summary alongside.','拖动或按方向键旋转。数值摘要见旁表。'));
  $('bubble').style.display='none';$('flat').textContent=flat?'3D':'2D';draw();

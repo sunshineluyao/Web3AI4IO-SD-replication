@@ -90,7 +90,7 @@ summary{font-weight:600;cursor:pointer;font-size:15px}.lower p{margin:7px 0;font
 #f6Trial{width:100%;margin:9px 0;accent-color:#087c70}#f6Search{font-size:13px;font-weight:600;color:#26535a}/*SKIN*/</style></head><body>
 <div class="shell">
 <header class="bar"><button class="logo" id="brand" aria-label="Web3AI4IO home"><svg viewBox="0 0 34 32" width="34" height="32" aria-hidden="true"><path fill="#79f4dd" d="M0 8 16 0 33 8 16 16Z"/><path stroke="#50c9bd" fill="none" stroke-width="3" d="m1 15 15 8 16-8M1 22l15 8 16-8"/></svg><b>Web3AI4IO</b><span>Market Observatory</span></button>
-<div class="links"><a id="repo" target="_blank" rel="noopener" href="https://github.com/sunshineluyao/Web3AI4IO-SD-replication">GitHub ↗</a><a id="dataset" target="_blank" rel="noopener" href="https://huggingface.co/datasets/zlysunshine/web3ai4io-sd">Dataset ↗</a><button id="lang">中文</button><button id="expand" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div></header>
+<div class="links"><a id="repo" target="_blank" rel="noopener" href="https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication">GitHub ↗</a><a id="dataset" target="_blank" rel="noopener" href="https://huggingface.co/datasets/global-nomad-nexus/web3ai4io-sd">Dataset ↗</a><button id="lang">中文</button><button id="expand" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div></header>
 <section id="cover" aria-label="Market Observatory">
  <section id="landing">
    <div class="lede">

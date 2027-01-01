@@ -62,7 +62,16 @@ def check():
     sc=yaml.safe_load((ROOT/"space/README.md").read_text().split("---")[1])
     require(sc["sdk"]=="static" and sc["app_file"]=="index.html" and set(paths["space"])=={"README.md","index.html"},"Unexpected Space")
     body=(ROOT/'space/index.html').read_text()
-    require(TARGET['dataset'] in body and '__DATA__' not in body and '<script src=' not in body,"Space payload")
+    # Private staging keeps the public organisation URLs when copied to the Hub.
+    public_data = "https://huggingface.co/datasets/global-nomad-nexus/web3ai4io-sd"
+    public_space = "https://huggingface.co/spaces/global-nomad-nexus/web3ai4io-explorer"
+    public_code = "https://github.com/Global-Nomad-Nexus/Web3AI4IO-SD-replication"
+    require(public_data in body and public_code in body and '__DATA__' not in body and '<script src=' not in body,"Space payload")
+    require(public_space in (ROOT/"dataset/README.md").read_text() and cr["url"] == public_data, "Public Hub links")
+    for kind, paths_in_release in paths.items():
+        for name in paths_in_release:
+            raw = (ROOT/kind/name).read_bytes().lower()
+            require(OWNER.encode() not in raw and SOURCE.split("/")[0].encode() not in raw,"Personal link in "+name)
     print("Verified 19 permitted source files, 37 data configurations, 630 token-days, 167,136 links, 12,240 event minutes and the static Space.",flush=True)
     return paths
 def deploy(pathmap,token,api=None):
