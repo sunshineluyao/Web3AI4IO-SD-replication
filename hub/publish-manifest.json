@@ -4,7 +4,7 @@
     "dataset": "zlysunshine/web3ai4io-sd",
     "space": "zlysunshine/web3ai4io-explorer"
   },
-  "request_upload": true,
+  "request_upload": false,
   "files": {
     "dataset": {
       "README.md": "f649b9c9733800d637c14a8a784ef75a2835d3df98534befecfd1e3407c7f36a",
