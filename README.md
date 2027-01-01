@@ -13,6 +13,10 @@
   <a href="#cite"><img src="docs/button-cite.svg" width="70" height="36" alt="Cite" title="Get the six-author citation in BibTeX and CFF"></a>
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25866323"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25866323.svg" alt="Zenodo DOI for Web3AI4IO v1.0.0 — 10.5281/zenodo.25866323" title="Cite Web3AI4IO v1.0.0 on Zenodo"></a>
+</p>
+
 # A cross-chain dataset and open framework for interdisciplinary scientific inquiry into token launch platforms
 
 Shilin&nbsp;Ou · Yutian&nbsp;Wang · Luyao&nbsp;Zhang · Xuewen&nbsp;Yu · Lingfang&nbsp;Li · Lin&nbsp;William&nbsp;Cong
